@@ -1,0 +1,251 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+/* Essential */
+body{
+    margin: 0px;
+    padding: 0px;
+}
+.bold{
+    font-weight: bold;
+}
+/* nav bar */
+.nav-title{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 100px 100px 100px 100px; 
+}
+.nav-bar{
+    list-style: none;
+    display: flex;
+    gap: 70px;
+}
+.nav-bar a{
+    text-decoration: none;
+    color:#252432;
+}
+/* Hero section */
+.hero-section{
+    display: flex;
+    align-items: center;
+    margin: 100px 100px 100px 100px; 
+    justify-content: space-between;
+}
+.hero-contianer h1{
+     font-size: 65px;
+     font-family:"Noto Serif";
+}
+.hero-contianer p{
+    font-size: 22px;
+    font-family: "Inter";
+    color: #000000;
+}
+/* Cart section */
+.cart{
+    margin: 100px 100px 100px 100px; 
+}
+.cart-title{
+   text-align: center;
+   padding-bottom:30px;
+}
+.cart-title-h{
+    font-family: "Noto Serif";
+    font-size: 50px
+}
+.cart-title-p{
+    font-family: "Inter";
+    font-size: 22px;
+}
+.cart-container{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    
+}
+.cart-context{
+    text-align: center;
+    color: #111111;
+    font-family: "Inter";
+    font-size :22px
+}
+.btn-cart{
+    border: none;
+    background-color:#E95A08;
+    color: #FFFFFF;
+    font-size: 12px;
+    width: 270px;
+    height: 50px;
+    margin-bottom: 20px;
+}
+/* frame */
+.frame{
+    margin: 100px;
+}
+.frame-container{
+    display: flex;
+    justify-content: space-between;
+    gap:50px;
+}
+.frame-title{
+    padding-top: 20px;
+    font-family:"Noto serif";
+    font-weight: bold;
+    font-size:50px;
+}
+ul{
+    padding-bottom: 30px;
+}
+li{
+    font-family: "Inter";
+    font-size: 22px;
+    color: #7c7c7c ;
+    padding: 10px;
+}
+/* deal */
+.deal-description {
+    text-align: center;
+    padding: 10px;
+}
+
+.deal-title {
+    font-family: "Noto Serif";
+    font-size: 50px;
+    font-weight: bold;
+}
+
+.deal-passage {
+    font-family: "Inter";
+    font-size: 22px;
+}
+
+.deal {
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+    color: white;
+}
+
+/* 🔥 MAIN FIX AREA */
+.deal-item {
+    position: relative;
+    border: none;
+    overflow: hidden;
+    padding: 10px;
+}
+
+.deal-item img {
+    width: 100%;
+    border-radius: 10px;
+    /* display: block; */
+}
+.deal-container {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    
+    text-align: center;
+    font-size: 15px;
+    font-family: "Noto Serif";
+}
+
+.deal-container a {
+    color: #FFFFFF;
+}
+.deal-item.big {
+    position: relative;
+}
+/* newsteller */
+
+.newsletter {
+    width:100%;
+    height:500px;
+    background-image: url("assets/news-letter-bg.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+
+/* Content */
+.newsletter-container {
+    padding:200px;
+    text-align: center;
+    color: white;
+}
+
+/* Title */
+.newsletter-title {
+    font-size: 40px;
+    font-family: "Noto Serif";
+    margin-bottom: 20px;
+}
+
+/* Input + button layout */
+.newsletter input {
+    padding: 12px;
+    width: 250px;
+    border: none;
+    outline: none;
+}
+
+.newsletter button {
+    padding: 12px 20px;
+    border: none;
+    background: #E95A08;
+    color: white;
+}
+/* Footer */
+.footer{
+    display: flex;
+    justify-content: space-between;
+    padding:70px 150px;
+}
+.footer-1{
+    border:none;
+    overflow:hidden;
+    width: 500px;
+    height:350px;
+    font-size: 22px;
+    font-family: "Inter";
+    color:gray;
+}
+.footer-link1{
+    
+}
+.footer-link1 li{
+    margin-top: 10px;
+}
+.footer-link1 ul{
+    list-style: none;
+}
+.footer-link1 a{
+    text-decoration: none;
+    color: #7c7c7c;
+}
+.footer-link2{
+
+}
+.footer-link2 ul{
+    list-style: none;
+}
+.footer-link2 li{
+    margin-top: 10px;
+}
+.footer-link2 a{
+    text-decoration: none;
+    color: #7c7c7c;
+}
+.footer-logos{
+    justify-content: center;
+    align-items: center;
+}
+.footer-logos img{
+       margin-right: 30px;
+    
+}
+/* mini device responsive */
+/* Tablet */
+@media (min-width: 768px ){
+  body {
+    font-size: 16px;
+  }
+}
